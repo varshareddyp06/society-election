@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Society Survey & Election System</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        header{
+            background:#2c3e50;
+            color:white;
+            padding:15px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+        }
+
+        nav a:hover{
+            color:#f1c40f;
+        }
+
+        .hero{
+            text-align:center;
+            padding:80px 20px;
+            background:white;
+        }
+
+        .hero h1{
+            color:#2c3e50;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            color:#555;
+            width:70%;
+            margin:auto;
+            line-height:1.6;
+        }
+
+        .buttons{
+            margin-top:30px;
+        }
+
+        .buttons button{
+            padding:12px 25px;
+            margin:10px;
+            border:none;
+            border-radius:5px;
+            background:#3498db;
+            color:white;
+            cursor:pointer;
+        }
+
+        .buttons button:hover{
+            background:#2980b9;
+        }
+
+        .features{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:20px;
+            padding:40px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:8px;
+            text-align:center;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        footer{
+            text-align:center;
+            background:#2c3e50;
+            color:white;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>🏢 Society Election System</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+        <a href="polls.html">Polls</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Society Survey & Election System</h1>
+
+    <p>
+        Participate in surveys, vote for representatives,
+        and stay updated with society activities through a
+        simple and transparent platform.
+    </p>
+
+    <div class="buttons">
+        <a href="register.html"><button>Register</button></a>
+        <a href="login.html"><button>Login</button></a>
+        <a href="polls.html"><button>View Polls</button></a>
+    </div>
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <h3>📋 Surveys</h3>
+        <p>Share your feedback on society services.</p>
+    </div>
+
+    <div class="card">
+        <h3>🗳 Elections</h3>
+        <p>Vote for society representatives.</p>
+    </div>
+
+    <div class="card">
+        <h3>🏆 Results</h3>
+        <p>View election results instantly.</p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Society Survey & Election System
+</footer>
+
+</body>
+</html>
